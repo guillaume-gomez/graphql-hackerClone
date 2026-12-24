@@ -2107,8 +2107,8 @@ universalify@^0.1.0:
   resolved "https://registry.yarnpkg.com/universalify/-/universalify-0.1.1.tgz#fa71badd4437af4c148841e3b3b165f9e9e590b7"
 
 unzip-stream@^0.3.0:
-  version "0.3.0"
-  resolved "https://registry.yarnpkg.com/unzip-stream/-/unzip-stream-0.3.0.tgz#c30c054cd6b0d64b13a23cd3ece911eb0b2b52d8"
+  version "0.3.5"
+  resolved "https://registry.yarnpkg.com/unzip-stream/-/unzip-stream-0.3.5.tgz#65943cd2d93e763a6f52182903a620e0a8a55099"
   dependencies:
     binary "^0.3.0"
     mkdirp "^0.5.1"
